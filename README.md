@@ -1,8 +1,8 @@
-# Spatineo Discovery
+# Spatineo Discovery&#174;
 
-Spatineo Discovery is an AI-powered ArcGIS Pro add-in designed to streamline the process of finding and integrating high-quality geospatial data into GIS workflows. It addresses the common challenge of spending excessive time locating, validating, and cleaning data layers by providing a natural language search interface and automated data categorization.
+Spatineo Discovery&#174; is an AI-powered ArcGIS Pro add-in designed to streamline the process of finding and integrating high-quality geospatial data into GIS workflows. It addresses the common challenge of spending excessive time locating, validating, and cleaning data layers by providing a natural language search interface and automated data categorization.
 
-Spatineo Discovery transforms GIS workflows, allowing professionals to find, assess, and use task-relevant data without jumping between multiple portals or manually testing services. It is supported by an extensive, monitored database of Open Geospatial Services and is backed by four million indexed datasets and 15 years of GIS expertise. Spatineo is trusted by over 100 organizations, including government agencies like Natural Resources Canada and research institutions.
+Spatineo Discovery&#174; transforms GIS workflows, allowing professionals to find, assess, and use task-relevant data without jumping between multiple portals or manually testing services. It is supported by an extensive, monitored database of Open Geospatial Services and is backed by four million indexed datasets and 15 years of GIS expertise. Spatineo is trusted by over 100 organizations, including government agencies like Natural Resources Canada and research institutions.
 
 Learn more at [spatineodiscovery.ai](https://www.spatineodiscovery.ai)
 
